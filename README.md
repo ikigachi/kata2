@@ -1,4 +1,31 @@
-# Kata 2
+<h1 align="center">Kata 2 · Input and Output</h1>
+
+<p align="center">
+  <strong>Java input/output with streams</strong><br>
+  Read movies from a file, URL, or memory, group them by genre, and write a summary.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-27-ED8B00" alt="Java 27">
+  <img src="https://img.shields.io/badge/Maven-3.9.16-C71A36" alt="Maven 3.9.16">
+  <img src="https://img.shields.io/badge/JUnit-5.11.4-25A162" alt="JUnit 5.11.4">
+</p>
+
+<p align="center">
+  <a href="#compilation-and-execution">Quick start</a> ·
+  <a href="#project-structure">Project structure</a> ·
+  <a href="#video">Video demo</a> ·
+  <a href="#verification">Tests</a>
+</p>
+
+## Table of contents
+
+| # | Section | # | Section |
+| --- | --- | --- | --- |
+| 1 | [Objective](#objective) | 5 | [Repetitions](#repetitions) |
+| 2 | [Compilation and execution](#compilation-and-execution) | 6 | [Verification](#verification) |
+| 3 | [Dependencies and JDK](#dependencies-and-jdk) | 7 | [Video](#video) |
+| 4 | [Project Structure](#project-structure) | | |
 
 ## Objective
 
@@ -34,7 +61,7 @@ Malformed rows report their row number. Invalid input is reported separately fro
 ## Dependencies and JDK
 
 - JDK 27
-- Maven
+- Maven 3.9.16
 - JUnit Jupiter 5.11.4, used only for tests
 
 The application uses the Java standard library and has no external runtime dependencies.
