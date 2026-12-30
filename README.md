@@ -33,11 +33,12 @@ Read tabular data through an InputStream, transform each row into a domain objec
 
 ## Compilation and execution
 
-Run from the project root with JDK 27:
+Run from the project root with JDK 27 and Apache Maven 3.9.16. Check both versions before compiling.
 
 ```bash
+mvn --version
 mvn clean compile
-mvn exec:java -Dexec.mainClass="software.ulpgc.katas.Main"
+mvn org.codehaus.mojo:exec-maven-plugin:3.6.4:java -Dexec.mainClass="software.ulpgc.katas.Main"
 ```
 
 The program reads data.tsv and writes the following summary to the console and summary.txt:
@@ -51,7 +52,7 @@ ScienceFiction: 2
 Pass another file path or a URL as the first argument:
 
 ```bash
-mvn exec:java -Dexec.mainClass="software.ulpgc.katas.Main" -Dexec.args="movies.tsv"
+mvn org.codehaus.mojo:exec-maven-plugin:3.6.4:java -Dexec.mainClass="software.ulpgc.katas.Main" -Dexec.args="movies.tsv"
 ```
 
 The UTF-8 input must have the header `title<TAB>genre` and exactly two tab-separated columns per row. Names must not be blank. Supported genres are `ScienceFiction`, `Action`, and `Animation`, with matching capitalization. Surrounding field whitespace is removed. Empty files and header-only files produce an empty summary.
