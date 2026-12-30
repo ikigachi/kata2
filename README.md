@@ -33,11 +33,12 @@ Read tabular data through an InputStream, transform each row into a domain objec
 
 ## Compilation and execution
 
-Run from the project root with JDK 27:
+Run from the project root with JDK 27 and Apache Maven 3.9.16. Check both versions before compiling.
 
 ```bash
+mvn --version
 mvn clean compile
-mvn exec:java -Dexec.mainClass="software.ulpgc.katas.Main"
+mvn org.codehaus.mojo:exec-maven-plugin:3.6.4:java -Dexec.mainClass="software.ulpgc.katas.Main"
 ```
 
 The program reads data.csv and writes the following summary to the console and summary.txt:
@@ -50,7 +51,7 @@ Cervantes: 2
 Pass another file path or a URL as the first argument:
 
 ```bash
-mvn exec:java -Dexec.mainClass="software.ulpgc.katas.Main" -Dexec.args="books.csv"
+mvn org.codehaus.mojo:exec-maven-plugin:3.6.4:java -Dexec.mainClass="software.ulpgc.katas.Main" -Dexec.args="books.csv"
 ```
 
 The UTF-8 input must include the header columns `author, title` in that order, separated by commas, and exactly the same number of fields in each record. Author and title must not be blank. Surrounding field whitespace is removed. Empty and header-only files produce an empty summary.
